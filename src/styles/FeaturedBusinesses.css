@@ -1,0 +1,132 @@
+.featured {
+  background-color: #f9f9f9;
+  padding: 60px 0;
+}
+
+.featured .container h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 3rem;
+  color: #333;
+}
+
+.business-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-image {
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+}
+
+.card h3 {
+  padding: 1.5rem 1.5rem 0.5rem;
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.card p {
+  padding: 0.3rem 1.5rem;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.rating {
+  color: #ff6b35;
+  font-weight: 600;
+}
+
+.location {
+  color: #666;
+}
+
+.status {
+  font-weight: 600;
+}
+
+.status.open {
+  color: #27ae60;
+}
+
+.status.closed {
+  color: #e74c3c;
+}
+
+.card-buttons {
+  display: flex;
+  gap: 0.5rem;
+  padding: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.card-buttons button {
+  flex: 1;
+  padding: 0.6rem;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  min-width: 70px;
+  transition: all 0.3s;
+}
+
+.btn-call {
+  background-color: #3498db;
+  color: white;
+}
+
+.btn-call:hover {
+  background-color: #2980b9;
+}
+
+.btn-whatsapp {
+  background-color: #25d366;
+  color: white;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1fb352;
+}
+
+.btn-directions {
+  background-color: #ff6b35;
+  color: white;
+}
+
+.btn-directions:hover {
+  background-color: #e55a2b;
+}
+
+@media screen and (max-width: 768px) {
+  .business-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-buttons {
+    padding: 1rem;
+  }
+
+  .card-buttons button {
+    padding: 0.5rem;
+    font-size: 0.85rem;
+  }
+}

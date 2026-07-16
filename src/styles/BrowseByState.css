@@ -1,0 +1,69 @@
+.browse-states {
+  background-color: white;
+  padding: 60px 0;
+}
+
+.browse-states .container h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 3rem;
+  color: #333;
+}
+
+.states-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.state-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.state-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.state-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.state-card p {
+  margin-bottom: 1.5rem;
+  opacity: 0.9;
+}
+
+.state-card button {
+  background-color: #ff6b35;
+  color: white;
+  padding: 0.6rem 1.5rem;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.state-card button:hover {
+  background-color: #e55a2b;
+}
+
+@media screen and (max-width: 768px) {
+  .states-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .state-card {
+    padding: 1.5rem;
+  }
+
+  .state-card h3 {
+    font-size: 1.2rem;
+  }
+}
